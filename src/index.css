@@ -93,7 +93,11 @@ p {
 .pill-link:focus-visible {
   outline: 3px solid var(--color-accent);
   outline-offset: 4px;
-}   
+} 
+
+.projects {
+  background: var(--projects-background);
+}
 
 .experience {
   background: var(--experience-background);
@@ -132,10 +136,15 @@ p {
 
 .pottery {
   background: var(--pottery-background);
+  padding: 1rem;
 }
 
-.projects {
-  background: var(--projects-background);
+.pottery-img {
+  max-width: 100%;
+  height: auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 
 .contact {
