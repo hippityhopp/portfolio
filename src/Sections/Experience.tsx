@@ -16,15 +16,15 @@ function Experience() {
       <p>2021-2025</p>
       <p>
         I moved the front end of Vehicle Event Manager, an app used by thousands
-        of employees worldwide, from AngularJS to Recat and TypeScript. I also
+        of employees worldwide, from AngularJS to React and TypeScript. I also
         designed and built features for it, grew into a lead role and was
         promoted in 2023.
       </p>
 
       <h2>Along the Way</h2>
       <p>
-        Helped onboard new team members, lead production support,
-        participated on the on-call rotation, and ran mighttime releases.
+        Helped onboard new team members, led production support,
+        participated on the on-call rotation, and ran nighttime releases.
       </p>
     </div>
   );

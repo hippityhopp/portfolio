@@ -6,7 +6,7 @@ function Hero() {
         I'm Hope, a software engineer in Austin. I can work across the stack,
         but the part people see and touch is my favorite.
       </p>
-      <a href="#experience">My Work</a>
+      <a href="#projects">My Work</a>
       <a href="#contact">Contact Me</a>
     </>
   );
