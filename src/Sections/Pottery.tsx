@@ -1,5 +1,14 @@
 function Pottery() {
-  return <h1>Pottery</h1>;
+  return (
+    <>
+      <h1>I make vases, not mugs.</h1>
+      <p>
+        I have been taking pottery classes since 2022. I love the ability to
+        create something tangible with my hands. Clay is good practice for
+        front-end work, you find out quickly when something is awkward to hold.
+      </p>
+    </>
+  );
 }
 
 export default Pottery;
