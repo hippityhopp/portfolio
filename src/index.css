@@ -2,6 +2,7 @@
   --color-text: #6D1F42;
   --color-background: #ffffff;
   --color-accent: #EF6F3C;
+  --color-header: #FF7BAC;
 
   --font-heading: "Righteous", serif;
   --font-body: "Nunito", sans-serif;
@@ -26,6 +27,7 @@ h1{
   font-weight: 400;
   margin: 0;
 }
+
 h2 {
   font-family: var(--font-heading);
   line-height: 1.1;
@@ -35,6 +37,7 @@ h2 {
 
 p {
   margin: 0;
+  padding: 0.5rem 0;
 }
 
 .header {
@@ -58,12 +61,35 @@ p {
   text-decoration: underline;
 }
 
-.pottery {
-  background: var(--pottery-background);
-}
-
 .hero {
   background: var(--hero-background);
+  padding: 1rem;
+}
+
+.hero nav {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.pill-link {
+  display: inline-block;
+  border-radius: 999px;
+  background: var(--color-accent);
+  color: white !important;
+  text-decoration: none;
+  padding: 0.5rem 1rem;
+    text-underline-offset: 4px;
+}
+
+.pill-link:hover,
+.pill-link:focus-visible {
+  outline: 3px solid var(--color-accent);
+  outline-offset: 4px;
+}   
+
+.pottery {
+  background: var(--pottery-background);
 }
 
 .projects {
