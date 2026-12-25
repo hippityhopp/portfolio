@@ -1,6 +1,6 @@
 function Experience() {
   return (
-    <div id="experience">
+    <div id="experience" className="experience">
       <h1>Experience</h1>
       <h2>Software Engineer 2</h2>
       <p>Enterprise Mobility, Connected Car</p>

@@ -1,0 +1,64 @@
+:root {
+  --color-text: #6D1F42;
+  --color-background: #ffffff;
+  --color-accent: #EF6F3C;
+
+  --font-heading: "Righteous", serif;
+  --font-body: "Nunito", sans-serif;
+
+  --header-background: #FF7BAC;
+  --hero-background: #D3B6D3;
+  --projects-background: #B8CEE8;
+  --experience-background: #F5F5F5;
+  --pottery-background: #EFCE7B;
+  --contact-background: #6D1F42;
+}
+
+body {
+  font-family: var(--font-body);
+  color: var(--color-text);
+  background: var(--color-background);
+  margin: 0;
+}
+
+h1{
+  font-family: var(--font-heading);
+  line-height: 1.1;
+  font-weight: 400;
+  margin: 0;
+}
+h2 {
+  font-family: var(--font-heading);
+  line-height: 1.1;
+  font-weight: 200;
+  margin: 0;
+}
+
+p {
+  margin: 0;
+}
+
+.header {
+  background: var(--header-background);
+}
+
+.pottery {
+  background: var(--pottery-background);
+}
+
+.hero {
+  background: var(--hero-background);
+}
+
+.projects {
+  background: var(--projects-background);
+}
+
+.experience {
+  background: var(--experience-background);
+}
+
+.contact {
+  background: var(--contact-background);
+  color: var(--color-accent);
+}

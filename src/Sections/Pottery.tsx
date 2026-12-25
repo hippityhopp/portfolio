@@ -1,6 +1,6 @@
 function Pottery() {
   return (
-    <div id="pottery">
+    <div id="pottery" className="pottery">
       <h1>I make vases, not mugs.</h1>
       <p>
         I have been taking pottery classes since 2022. I love the ability to
