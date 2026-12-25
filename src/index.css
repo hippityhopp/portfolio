@@ -5,8 +5,7 @@
 
   --font-heading: "Righteous", serif;
   --font-body: "Nunito", sans-serif;
-
-  --header-background: #FF7BAC;
+  --header-background: #D3B6D3;
   --hero-background: #D3B6D3;
   --projects-background: #B8CEE8;
   --experience-background: #F5F5F5;
@@ -40,6 +39,23 @@ p {
 
 .header {
   background: var(--header-background);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap; 
+  padding: 1rem;
+}
+
+.header a {
+    padding: 0.5rem 1rem;
+    color: var(--color-accent);
+    text-decoration: none;
+    text-underline-offset: 4px;
+}
+
+.header a:hover,
+.header a:focus-visible {
+  text-decoration: underline;
 }
 
 .pottery {
