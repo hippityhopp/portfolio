@@ -1,6 +1,6 @@
 :root {
   --color-text: #6D1F42;
-  --color-background: #ffffff;
+  --color-background: #F5F5F5;
   --color-accent: #EF6F3C;
   --color-header: #FF7BAC;
 
@@ -103,4 +103,33 @@ p {
 .contact {
   background: var(--contact-background);
   color: var(--color-accent);
+  padding: 1rem;
+}
+
+.contact p {
+    color: var(--color-background);
+}
+.contact-email {
+  display: inline-block;
+  color: var(--color-background) !important;
+  font-weight: bold;
+  font-size: 1.1rem;
+}
+
+.contact nav {
+  display: flex;
+  padding-top: .5rem;
+  gap: 1rem;
+}
+
+.contact a {
+    padding-right: 0.5rem;
+    color: var(--color-accent);
+    text-decoration: none;
+    text-underline-offset: 4px;
+}
+
+.contact a:hover,
+.contact a:focus-visible {
+  text-decoration: underline;
 }
