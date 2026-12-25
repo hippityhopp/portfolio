@@ -1,6 +1,6 @@
 function Contact() {
   return (
-    <>
+    <div id="contact">
       <h1>Say hello!</h1>
       <p>
         Email is best. I would love to talk about front-end work, UX, or glazes!
@@ -22,7 +22,7 @@ function Contact() {
       >
         GitHub
       </a>
-    </>
+    </div>
   );
 }
 
