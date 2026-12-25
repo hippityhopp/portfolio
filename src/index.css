@@ -35,6 +35,13 @@ h2 {
   margin: 0;
 }
 
+h3 {
+  font-family: var(--font-heading);
+  line-height: 1.1;
+  font-weight: 100;
+  margin-bottom: 0;
+}
+
 p {
   margin: 0;
   padding: 0.5rem 0;
@@ -88,16 +95,47 @@ p {
   outline-offset: 4px;
 }   
 
+.experience {
+  background: var(--experience-background);
+  padding: 1rem;
+}
+
+.experience-content {
+  max-width: 60rem;
+  margin: 0 auto;
+}
+
+.experience-section {
+  display: flex;
+  flex-direction: row;
+  gap: 1rem;
+  align-items: center;
+}   
+.experience-title-date {
+  flex: 1;
+}
+
+.experience-title {
+  flex: 1;
+  padding-bottom: 1rem;
+}
+
+.experience p{
+    flex: 2;
+}
+
+.experience-divider {
+  height: 1px;
+  background: var(--color-text);
+  margin: 1rem 0;
+}           
+
 .pottery {
   background: var(--pottery-background);
 }
 
 .projects {
   background: var(--projects-background);
-}
-
-.experience {
-  background: var(--experience-background);
 }
 
 .contact {
