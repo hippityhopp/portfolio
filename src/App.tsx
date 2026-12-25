@@ -10,11 +10,13 @@ function App() {
   return (
     <>
       <Header />
-      <Hero />
-      <Projects />
-      <Experience />
-      <Pottery />
-      <Contact />
+      <main>
+        <Hero />
+        <Projects />
+        <Experience />
+        <Pottery />
+        <Contact />
+      </main>
     </>
   );
 }
