@@ -1,3 +1,5 @@
+import vases from "../assets/vases.svg";
+
 function Pottery() {
   return (
     <div id="pottery" className="pottery">
@@ -10,7 +12,7 @@ function Pottery() {
       </p>
       <div className="pottery-img">
       <img
-        src="src/assets/vases.svg"
+        src={vases}
         alt="Pottery vases"
       />
       </div>
