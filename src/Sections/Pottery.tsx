@@ -11,8 +11,8 @@ function Pottery() {
           for front-end work, you find out quickly when something is awkward to
           hold.
         </p>
-        <div className="pottery-img">
-          <img src={vases} alt="Pottery vases" />
+        <div className="pottery-img-box">
+          <img src={vases} className="pottery-img" alt="Pottery vases" />
         </div>
       </div>
       <div className="pottery-shelf" />
