@@ -57,6 +57,17 @@ p {
   padding: 1rem;
 }
 
+@media (min-width: 700px) {
+  .header {
+  background: var(--header-background);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap; 
+  padding: 1rem;
+}
+}
+
 .header a {
   padding: 0.5rem 1rem;
   color: var(--color-accent);
@@ -67,6 +78,37 @@ p {
 .header a:hover,
 .header a:focus-visible {
   text-decoration: underline;
+}
+
+.menu-button {
+  display: block;
+  background: none;
+  border: none;
+  cursor: pointer
+}
+
+.list {
+  display: none;
+  list-style: none;
+}
+
+.list.open {
+  display: block;
+      display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+}
+
+@media (min-width: 700px) {
+  .menu-button {
+    display: none;
+  }
+
+  .list,
+  .list.open {
+    display: flex;
+    gap: 2rem;
+  }
 }
 
 .hero {
