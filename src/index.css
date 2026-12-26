@@ -1,7 +1,7 @@
 :root {
   --color-text: #6D1F42;
   --color-background: #F5F5F5;
-  --color-accent: #EF6F3C;
+  --color-accent: #25533F;
   --color-header: #FF7BAC;
 
   --font-heading: "Righteous", serif;
@@ -82,8 +82,8 @@ p {
 .pill-link {
   display: inline-block;
   border-radius: 999px;
-  background: var(--color-accent);
-  color: white !important;
+  background: var(--color-background);
+  color: var(--color-accent-2);
   text-decoration: none;
   padding: 0.5rem 1rem;
     text-underline-offset: 4px;
