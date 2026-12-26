@@ -58,10 +58,10 @@ p {
 }
 
 .header a {
-    padding: 0.5rem 1rem;
-    color: var(--color-accent);
-    text-decoration: none;
-    text-underline-offset: 4px;
+  padding: 0.5rem 1rem;
+  color: var(--color-accent);
+  text-decoration: none;
+  text-underline-offset: 4px;
 }
 
 .header a:hover,
@@ -84,7 +84,7 @@ p {
   display: inline-block;
   border-radius: 999px;
   background: var(--color-background);
-  color: var(--color-accent-2);
+  color: var(--color-accents);
   text-decoration: none;
   padding: 0.5rem 1rem;
   text-underline-offset: 4px;
