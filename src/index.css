@@ -97,6 +97,7 @@ p {
 
 .projects {
   background: var(--projects-background);
+  padding: 1rem;
 }
 
 .experience {
@@ -171,7 +172,7 @@ p {
 
 .contact a {
     padding-right: 0.5rem;
-    color: var(--color-accent);
+    color: var(--color-background);
     text-decoration: none;
     text-underline-offset: 4px;
 }
