@@ -1,7 +1,7 @@
 function Projects() {
   return (
     <div id="projects" className="projects">
-      <h1>Projects</h1>
+      <h2>Projects</h2>
       <p>Coming soon! </p>
     </div>
   );

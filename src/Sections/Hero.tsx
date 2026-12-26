@@ -4,7 +4,7 @@ function Hero() {
       <h1>I make interfaces.</h1>
       <h1>And vases.</h1>
       <p>
-        I'm Hope, a software engineer by day and a hobbist potter by night.
+        I'm Hope, a software engineer by day and a hobbyist potter by night.
         <br />I can work across the stack, but the part people see and touch is
         my favorite.
       </p>
