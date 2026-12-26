@@ -2,6 +2,7 @@
   --color-text: #6D1F42;
   --color-background: #F5F5F5;
   --color-accent: #25533F;
+  --color-accent-2: #EFCE7B;
   --color-header: #FF7BAC;
 
   --font-heading: "Righteous", serif;
@@ -86,7 +87,7 @@ p {
   color: var(--color-accent-2);
   text-decoration: none;
   padding: 0.5rem 1rem;
-    text-underline-offset: 4px;
+  text-underline-offset: 4px;
 }
 
 .pill-link:hover,
@@ -157,7 +158,7 @@ p {
 
 .contact {
   background: var(--contact-background);
-  color: var(--color-accent);
+  color: var(--pottery-background);
   padding: 1rem;
 }
 
@@ -171,6 +172,10 @@ p {
   font-size: 1.1rem;
 }
 
+.contact h2{
+  color: var(--color-accent-2);
+}
+
 .contact nav {
   display: flex;
   padding-top: .5rem;
@@ -178,10 +183,10 @@ p {
 }
 
 .contact a {
-    padding-right: 0.5rem;
-    color: var(--color-background);
-    text-decoration: none;
-    text-underline-offset: 4px;
+  padding-right: 0.5rem;
+  color: var(--color-background);
+  text-decoration: none;
+  text-underline-offset: 4px;
 }
 
 .contact a:hover,
