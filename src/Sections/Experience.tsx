@@ -3,6 +3,7 @@ function Experience() {
     <div id="experience" className="experience">
       <div className="experience-content">
         <h2>Experience</h2>
+        <div className="experience-divider" />
         <div className="experience-section">
           <div className="experience-title-date">
             <h3>Software Engineer 2</h3>
@@ -39,7 +40,7 @@ function Experience() {
         </div>
         <div className="experience-divider" />
         <div className="experience-section">
-          <div className="experience-title" >
+          <div className="experience-title">
             <h3>Along the Way</h3>
           </div>
           <p>
@@ -49,12 +50,10 @@ function Experience() {
         </div>
         <div className="experience-divider" />
         <div className="experience-section">
-          <div className="experience-title" >
+          <div className="experience-title">
             <h3>Tools I Use</h3>
           </div>
-          <p>
-            React, TypeScript, Java, SQL, SpringBoot, Git, BitBucket
-          </p>
+          <p>React, TypeScript, Java, SQL, SpringBoot, Git, BitBucket</p>
         </div>
       </div>
     </div>
