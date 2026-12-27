@@ -23,16 +23,24 @@ function Header() {
       </button>
       <ul id="menu-list" className={isOpen ? "list open" : "list"}>
         <li>
-          <a href="#projects">My Work</a>
+          <a href="#projects" onClick={() => setIsOpen(false)}>
+            My Work
+          </a>
         </li>
         <li>
-          <a href="#experience">Experience</a>
+          <a href="#experience" onClick={() => setIsOpen(false)}>
+            Experience
+          </a>
         </li>
         <li>
-          <a href="#pottery">Pottery</a>
+          <a href="#pottery" onClick={() => setIsOpen(false)}>
+            Pottery
+          </a>
         </li>
         <li>
-          <a href="#contact">Contact Me</a>
+          <a href="#contact" onClick={() => setIsOpen(false)}>
+            Contact Me
+          </a>
         </li>
       </ul>
     </header>
