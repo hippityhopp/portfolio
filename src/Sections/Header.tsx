@@ -7,6 +7,7 @@ function Header() {
 
   return (
     <header className="header">
+      <div className="header-content">
       <h2>Hope Horvath</h2>
       <button
         type="button"
@@ -21,6 +22,7 @@ function Header() {
           <img src={menu} alt="Menu" />
         )}
       </button>
+      </div>
       <ul id="menu-list" className={isOpen ? "list open" : "list"}>
         <li>
           <a href="#projects" onClick={() => setIsOpen(false)}>
