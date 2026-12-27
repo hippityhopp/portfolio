@@ -68,6 +68,7 @@ p {
 @media (min-width: 700px) {
   .header-content {
     width: auto;
+    padding: 0;
   }
 }
 
